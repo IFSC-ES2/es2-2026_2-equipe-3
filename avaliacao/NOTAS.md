@@ -2,8 +2,6 @@
 
 ## Tabela de Notas
 
-Todas as notas numéricas estão em escala de **0 a 10**.
-
 | Entrega                            | Peso | Damares | Eduardo | Marcus Jhuan | Talles | Willian |
 | ---------------------------------- | ---: | ------: | ------: | -----------: | -----: | ------: |
 | Entrega 1 - Kickoff                |    5 |     8,6 |     8,6 |          8,6 |    8,6 |     8,6 |
@@ -14,13 +12,14 @@ Todas as notas numéricas estão em escala de **0 a 10**.
 | Entrega 6 - Sprint 2               |   10 |     8,5 |     8,6 |          6,9 |    7,9 |     7,9 |
 | Entrega 7 - Sprint 3               |   10 |     8,3 |     8,6 |          2,3 |    8,6 |     8,2 |
 | Entrega 8 - Sprint 4               |   10 |     8,6 |     8,7 |          7,5 |    8,7 |     8,5 |
+| Entrega 9 - Release Candidate      |   10 |     9,0 |     9,2 |          8,4 |    9,3 |     8,7 |
 
 ## Nota Parcial
 
-| Integrante                        | Nota parcial |
-| --------------------------------- | -----------: |
-| Damares do Socorro Gonçalves Gaia | **8,5 / 10** |
-| Eduardo Cardoso Oliveira          | **8,6 / 10** |
-| Marcus Jhuan Epifanio Lima        | **7,0 / 10** |
-| Talles Souza da Cruz              | **8,5 / 10** |
-| Willian Ferreira dos Santos       | **8,3 / 10** |
+| Integrante | Nota parcial |
+|---|---:|
+| Damares do Socorro Gonçalves Gaia | **8,6 / 10** |
+| Eduardo Cardoso Oliveira | **8,7 / 10** |
+| Marcus Jhuan Epifanio Lima | **7,2 / 10** |
+| Talles Souza da Cruz | **8,6 / 10** |
+| Willian Ferreira dos Santos | **8,3 / 10** |
