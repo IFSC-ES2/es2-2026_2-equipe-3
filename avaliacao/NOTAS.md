@@ -14,13 +14,14 @@
 | Entrega 8 - Sprint 4               |   10 |     8,6 |     8,7 |          7,5 |    8,7 |     8,5 |
 | Entrega 9 - Release Candidate      |   10 |     9,0 |     9,2 |          8,4 |    9,3 |     8,7 |
 | Entrega 10 - Apresentação Final    |   10 |     6,7 |     6,7 |          6,7 |    6,7 |     6,7 |
+| Entrega 11 - Defesa Técnica        |   30 |     1,5 |     5,0 |          1,5 |    5,0 |     1,5 |
 
-## Nota Parcial
+## Nota Final
 
-| Integrante | Nota parcial |
+| Integrante | Nota final |
 |---|---:|
-| Damares do Socorro Gonçalves Gaia | **8,4 / 10** |
-| Eduardo Cardoso Oliveira | **8,5 / 10** |
-| Marcus Jhuan Epifanio Lima | **7,1 / 10** |
-| Talles Souza da Cruz | **8,4 / 10** |
-| Willian Ferreira dos Santos | **8,1 / 10** |
+| Damares do Socorro Gonçalves Gaia | **6,5 / 10** |
+| Eduardo Cardoso Oliveira | **7,5 / 10** |
+| Marcus Jhuan Epifanio Lima | **5,6 / 10** |
+| Talles Souza da Cruz | **7,5 / 10** |
+| Willian Ferreira dos Santos | **6,3 / 10** |
